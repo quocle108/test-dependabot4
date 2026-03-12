@@ -20,7 +20,7 @@ updates:
     assignees:
       - "quocle108"
     labels:
-      - "dependencies"
+      - "security"
     # Ignore major/minor for version updates (not security updates)
     ignore:
       - dependency-name: "*"
@@ -45,7 +45,7 @@ updates:
       # Case 4: No fix — no PR created, tracked in Security tab alerts
 
       # --- Version Updates (patch only) ---
-      version-patch-updates:
-        applies-to: version-updates
-        update-types:
-          - "patch"
+      # version-patch-updates:
+      #   applies-to: version-updates
+      #   update-types:
+      #     - "patch"
